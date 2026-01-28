@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="lol.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="lolsheet" />
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="lolsheet" />
+</head>
+<body>
+  <!-- En-tête -->
+  <header class="header">
+    <nav class="navbar">
+      <div class="left">
+        <span class="logo">NS</span>
+        <span class="email">njoumemis@gmail.com</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">home</a></li>
+        <li><a href="#apropos">A PROPOS</a></li>
+        <li><a href="#competences">COMPETENCES</a></li>
+        <li><a href="#projets">PROJET</a></li>
+        <li><a href="#contact" class="btn-navbar">Pour avoir mes services</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Présentation -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-text" data-aos="fade-right">
+        <h3>Njoumemi safia</h3>
+        <h1>Développeuse,Big Data & Intelligence Artificielle</h1>
+        <p>Je me nomme NJOUMEMI YANZIEYA SAFIA, étudiante en genie logiciel niveau 1  à l'IUGET. Curieuse, motivée et passionnée par les nouvelles technologie, je m'interesse particulièrement à l'Intelligence Artificielle et au big data.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn">Me contacter</a>
+          
+        </div>
+      </div>
+      <div class="hero-image" data-aos="fade-left">
+        <img src="mimi.jpg" alt="Photo de safia" />
+      </div>
+    </div>
+  </section>
+  <main>
+
+  <!-- Section Projets -->
+<section class="projects" id="projets">
+    <div class="projects-container">
+      <h2 data-aos="fade-up">Mes Projets </h2>
+      <div class="project-card" data-aos="zoom-in" lol="background-image: url('images/projet1.jpg');">
+  
+      <div class="project-card" data-aos="zoom-in" data-aos-delay="100" lol="background-image: url('images/projet2.jpg');">
+        <div class="project-info">
+          <h3>Site web  d’un restaurant </h3>
+      <p> Site web présentant les différents menus d'un restaurant. Projet en JavaScript,css,html .
+        Cliquez ici pour visiter mon site <a href="https://njoumemisafia.ltsa.cm/menu.html"> Mon restaurant</a>
+      </p>
+        </div>
+        <div class="hero-image" data-aos="fade-left">
+          <img src="foods.png" alt="Photo restaurant" />
+    </div>
+  </section>
+
+<!-- Section Compétences -->
+<section class="skills" id="competences">
+    <div class="skills-container">
+      <h2 data-aos="fade-up">Compétences</h2>
+  
+      <div class="skill" data-aos="fade-right">
+        <span class="skill-name">HTML</span>
+        <div class="progress-bar">
+          <div class="progress" lol="width: 50%"><span>50%</span></div>
+        </div>
+      </div>
+  
+      <div class="skill" data-aos="fade-right" data-aos-delay="100">
+        <span class="skill-name">CSS</span>
+        <div class="progress-bar">
+          <div class="progress" lol="width: 60%"><span>60%</span></div>
+        </div>
+      </div>
+  
+      <div class="skill" data-aos="fade-right" data-aos-delay="200">
+        <span class="skill-name">JavaScript</span>
+        <div class="progress-bar">
+          <div class="progress" lol="width: 60%"><span>25%</span></div>
+        </div>
+      </div>
+  
+      <div class="skill" data-aos="fade-right" data-aos-delay="300">
+        <span class="skill-name">Python</span>
+        <div class="progress-bar">
+          <div class="progress" lol="width: 10%"><span>10%</span></div>
+        </div>
+      </div>
+  
+        <div class="skill" data-aos="fade-right" data-aos-delay="400">
+          <span class="skill-name">SQL</span>
+          <div class="progress-bar">
+            <div class="progress" lol="width: 40%"><span>40%</span></div>
+      </div>
+      <div class="skill" data-aos="fade-right" data-aos-delay="400">
+        <span class="skill-name">Figma</span>
+        <div class="progress-bar">
+          <div class="progress" lol="width: 20%"><span>20%</span></div>
+    </div>
+  </section>
+<!-- Section À propos -->
+<section class="about" id="apropos">
+    <div class="about-container">
+      <div class="about-text" data-aos="fade-right">
+        <h2>À propos de moi</h2>
+        <p>
+          Je suis une développeuse passionnée spécialisé en génie logiciel. Curieuse, créative et rigoureuse.
+          Passionnée par le Big Data et l'intelligence artificielle
+        </p>
+        <p>
+          je souhaite développer des solutions intelligentes pour transformer les données en connaissances utiles
+        </p>
+      </div>
+  
+      <div class="about-image" data-aos="fade-left">
+        <img src="mimi.jpg" alt="Ma photo">
+      </div>
+    </div>
+  </section>
+<!-- Section Contact -->
+<section class="contact" id="contact">
+    <div class="contact-container">
+      <h2 data-aos="fade-up">Contactez-moi</h2>
+  
+      <form class="contact-form" data-aos="fade-up" data-aos-delay="100">
+        <div class="form-group">
+          <label for="name">Nom complet</label>
+          <input type="text" id="name" name="name" placeholder="Entrez votre nom" required>
+        </div>
+  
+        <div class="form-group">
+          <label for="email">Adresse Email</label>
+          <input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+        </div>
+  
+        <div class="form-group">
+          <label for="subject">Sujet</label>
+          <input type="text" id="subject" name="subject" placeholder="Sujet du message" required>
+        </div>
+  
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tapez votre message ici..." rows="5" required></textarea>
+        </div>
+  
+        <button type="submit" class="send-btn">Envoyer le message</button>
+      </form>
+    </div>
+  </section>
+
+    </section>
+  </main>
+<script src="sc.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+   <footer>
+    <p>&copy; 2025 safia. Portfolio personnel.</p>
+  </footer>
+</body>
+</html>
